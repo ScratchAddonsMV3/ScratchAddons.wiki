@@ -1,4 +1,11 @@
-**Minimum supported Chrome version**: 93?
+Current WIP PR: [#1](https://github.com/ScratchAddonsMV3/ScratchAddons/pull/1)
+
+***
+
+# Browser support
+
+- Chromium 93+
+- Firefox: unsupported
 
 # Removed features
 Lists of features that have been removed from the MV3 fork
@@ -6,3 +13,4 @@ Lists of features that have been removed from the MV3 fork
 1. 
 2. 
 
+***
